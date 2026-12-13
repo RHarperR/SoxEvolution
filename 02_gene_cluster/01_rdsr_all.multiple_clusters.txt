@@ -1,3 +1,22 @@
-GB_GCA_016716965.1	100: dsrH, dsrB, dsrA, dsrF, dsrE | 101: dsrF, dsrE, dsrB
-GB_GCA_016705575.1	216: dsrH, dsrB, dsrA, dsrF, dsrE | 217: dsrH, dsrB
-GB_GCA_013349825.1	482: dsrH, dsrB, dsrA, dsrF, dsrE | 481: dsrH, dsrB, dsrA, dsrF, dsrE
+RS_GCF_002355415.1	2: dsrA, dsrB | 3: dsrA, dsrB, dsrE, dsrF, dsrH
+GB_GCA_019911805.1	7: dsrA, dsrB, dsrE, dsrF, dsrH | 610: dsrA, dsrB
+GB_GCA_002255365.1	76: dsrA, dsrB, dsrE, dsrF, dsrH | 605: dsrA, dsrB
+GB_GCA_024102665.1	85: dsrA, dsrB, dsrE, dsrF, dsrH | 600: dsrA, dsrB
+GB_GCA_021783175.1	86: dsrA, dsrB, dsrE, dsrF, dsrH | 599: dsrA, dsrB
+GB_GCA_016716965.1	100: dsrA, dsrB, dsrE, dsrF, dsrH | 576: dsrB, dsrE, dsrF
+RS_GCF_002355735.1	106: dsrA, dsrB | 107: dsrA, dsrB, dsrE, dsrF, dsrH
+GB_GCA_004298065.1	144: dsrB, dsrE, dsrF, dsrH | 634: dsrA, dsrB
+GB_GCA_913053655.1	182: dsrA, dsrB, dsrE, dsrF, dsrH | 604: dsrA, dsrB
+GB_GCA_024653915.1	195: dsrA, dsrB, dsrE, dsrF, dsrH | 597: dsrA, dsrB
+GB_GCA_016705575.1	215: dsrA, dsrB, dsrE, dsrF, dsrH | 641: dsrB, dsrH
+RS_GCF_002356355.1	309: dsrA, dsrB | 310: dsrA, dsrB, dsrE, dsrF, dsrH
+RS_GCF_003932505.1	316: dsrA, dsrB, dsrE, dsrF, dsrH | 606: dsrA, dsrB
+GB_GCA_945787105.1	400: dsrA, dsrB, dsrE, dsrF, dsrH | 640: dsrA, dsrB
+RS_GCF_000006985.1	457: dsrA, dsrB, dsrE, dsrF | 458: dsrA, dsrB
+GB_GCA_022340825.1	476: dsrA, dsrB, dsrE, dsrF, dsrH | 601: dsrA, dsrB
+GB_GCA_013349825.1	481: dsrA, dsrB, dsrE, dsrF, dsrH | 482: dsrA, dsrB, dsrE, dsrF, dsrH
+GB_GCA_024227135.1	484: dsrA, dsrB, dsrE, dsrF, dsrH | 639: dsrA, dsrB
+GB_GCA_018812525.1	507: dsrA, dsrB, dsrE, dsrF, dsrH | 638: dsrA, dsrB
+GB_GCA_021777915.1	533: dsrA, dsrB, dsrE, dsrF, dsrH | 621: dsrA, dsrB
+GB_GCA_021813805.1	541: dsrB, dsrE, dsrF, dsrH | 619: dsrA, dsrB
+GB_GCA_013151235.1	563: dsrA, dsrB, dsrE, dsrF | 637: dsrA, dsrB

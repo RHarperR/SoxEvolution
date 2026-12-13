@@ -1,4 +1,8 @@
-Total clusters: 591
-Clusters with rdsrAB + dsrEFH: 591
-Genomes without clusters: 89
-Genomes with multiple clusters: 3
+Gap: 10
+Total clusters: 641
+Condition 1 (A AND B): 588
+Condition 2 ((A OR B) AND (E OR F OR H)): 591
+Intersection: 538
+Genomes with clusters: 619
+Genomes without clusters among input genomes: 58
+Genomes with multiple clusters: 22
